@@ -19,7 +19,10 @@ A Windows app that turns your PC into a private chat server, compatible with
 `privden-setup.exe` — one installer, about a minute to run.
 
 Plans and prices: **[privden.com/pricing](https://privden.com/pricing/)**.
-How to use it: **[the documentation](https://privden-wiki.vercel.app/)**.
+How to use it: **[the documentation](https://wiki.privden.net/)**.
+
+**privden is in public beta, and paid subscriptions are not open yet.** To try a subscription
+before the launch, write to [support@privden.com](mailto:support@privden.com) for a free coupon code.
 
 ### Requirements
 
@@ -34,7 +37,7 @@ How to use it: **[the documentation](https://privden-wiki.vercel.app/)**.
 security software, a company VPN or device management — often stop other devices from reaching a
 server on them, and quietly. If your computer belongs to your employer, use a personal one.
 
-There is no macOS or Linux download yet.
+There is also a Linux edition: **[privden for Linux](https://github.com/privden/privden-linux)**.
 
 ### Signed by Privden LLC
 
@@ -133,7 +136,7 @@ it always describes the build you downloaded. It is also installed with the prog
 
 - [privden.com](https://privden.com) — what privden is
 - [Plans and prices](https://privden.com/pricing/)
-- [Documentation](https://privden-wiki.vercel.app/)
+- [Documentation](https://wiki.privden.net/)
 - [CHANGELOG.md](CHANGELOG.md) — what changed, release by release
 - [Matrix](https://matrix.org/) — the open protocol privden speaks
 - [Tuwunel](https://github.com/matrix-construct/tuwunel) — the server privden runs

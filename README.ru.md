@@ -20,7 +20,11 @@
 `privden-setup.exe` — один установщик, ставится примерно за минуту.
 
 Тарифы и цены: **[privden.com/pricing](https://privden.com/pricing/)**.
-Как пользоваться: **[документация](https://privden-wiki.vercel.app/)**.
+Как пользоваться: **[документация](https://wiki.privden.net/ru)**.
+
+**privden сейчас в открытом бета-тестировании, платные подписки пока не открыты.** Чтобы
+попробовать подписку до запуска, напишите на [support@privden.com](mailto:support@privden.com) —
+пришлём бесплатный код купона.
 
 ### Требования
 
@@ -36,7 +40,7 @@
 другие устройства к серверу на них, причём молча. Если компьютер принадлежит работодателю,
 возьмите личный.
 
-Версий для macOS и Linux пока нет.
+Есть и версия для Linux: **[privden для Linux](https://github.com/privden/privden-linux)**.
 
 ### Подписано Privden LLC
 
@@ -137,7 +141,7 @@ privden — проприетарная программа, она распрос
 
 - [privden.com](https://privden.com) — что такое privden
 - [Тарифы и цены](https://privden.com/pricing/)
-- [Документация](https://privden-wiki.vercel.app/)
+- [Документация](https://wiki.privden.net/ru)
 - [CHANGELOG.md](CHANGELOG.md) — что менялось от выпуска к выпуску (по-английски)
 - [Matrix](https://matrix.org/) — открытый протокол, на котором говорит privden
 - [Tuwunel](https://github.com/matrix-construct/tuwunel) — сервер, который запускает privden

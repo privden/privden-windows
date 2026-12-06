@@ -7,6 +7,47 @@ builds and were never published — see [Before 0.1.3](#before-013) if you have 
 
 ---
 
+## [0.17.1] — 2026-12-06
+
+Versions 0.16.2 to 0.17.0 were internal builds and were never published; their work is part of
+this release.
+
+### privden Connect in the menu
+
+- **Get Connect…** opens the privden shop in your browser, already signed in. While Connect is on,
+  the same item reads **Subscription and billing…**.
+- **Enable Connect checks your subscription first.** Without one it says so and changes nothing.
+  With one it warns about your devices and connects; the warning is shown only until the first
+  connection.
+- **When a subscription ends, privden stops connecting at once** instead of retrying for hours, and
+  the privden menu says what happened. Pressing the switch again checks the subscription once more.
+
+### The end of first run
+
+- First run ends with a summary that names your server and says what comes next, then a window
+  with your account and how to sign in. Where Connect is available and not yet on, that window
+  offers **Get Connect…**.
+
+### Backups
+
+- **The key of your first backup is shown only after Windows confirms it is you**, as seeing the
+  key again and restoring already were. On a Windows account with no password the first backup is
+  refused, because that check cannot be made.
+
+### Fixes
+
+- A file privden could not read on the disk was taken to mean the computer had never been
+  registered, and could send you to reserve a name you already hold. It is now reported as a fault
+  on the disk.
+
+### Upgrading
+
+- Install over 0.16.1 as usual: the installer stops privden, replaces the program, and leaves
+  `C:\ProgramData\privden` alone.
+- The bundled Tuwunel server is unchanged, v2.0.0.
+
+---
+
 ## [0.16.1] — 2026-11-23
 
 The first signed release, and the first published since 0.4.0. Versions 0.4.1 to 0.16.0 were
@@ -293,6 +334,7 @@ anyone holding an internal build does not discover it the hard way.
 
 ---
 
+[0.17.1]: https://github.com/privden/privden-windows/releases/tag/v0.17.1
 [0.16.1]: https://github.com/privden/privden-windows/releases/tag/v0.16.1
 [0.4.0]: https://github.com/privden/privden-windows/releases/tag/v0.4.0
 [0.1.3]: https://github.com/privden/privden-windows/releases/tag/v0.1.3
